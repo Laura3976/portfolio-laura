@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetLife | Adote. Cuide. Ame.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">Pet<span>Life</span>.</a>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#missao">Nossa missão</a>
+        <a href="#animais">Adote</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <a href="#animais" class="nav-button">Quero adotar</a>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <span class="tag">UM NOVO AMIGO ESPERA POR VOCÊ</span>
+
+        <h1>Todo animal merece<br>
+            um <span>lar cheio de amor.</span>
+        </h1>
+
+        <p>
+            Encontre seu novo melhor amigo e transforme
+            uma vida através da adoção.
+        </p>
+
+        <a href="#animais" class="primary-button">
+            Conhecer animais →
+        </a>
+    </div>
+</section>
+
+<section class="mission" id="missao">
+    <div class="section-heading">
+        <span>NOSSO PROPÓSITO</span>
+        <h2>Nossa missão</h2>
+        <p>
+            Acreditamos que todo animal merece carinho,
+            proteção e uma família.
+        </p>
+    </div>
+
+    <div class="mission-grid">
+
+        <article class="mission-card">
+            <div class="mission-icon">🐾</div>
+            <h3>Amor</h3>
+            <p>Promover relações de carinho e respeito entre pessoas e animais.</p>
+        </article>
+
+        <article class="mission-card">
+            <div class="mission-icon">🏡</div>
+            <h3>Proteção</h3>
+            <p>Incentivar a adoção responsável e oferecer novas oportunidades.</p>
+        </article>
+
+        <article class="mission-card">
+            <div class="mission-icon">❤️</div>
+            <h3>Cuidado</h3>
+            <p>Valorizar o bem-estar e a qualidade de vida dos animais.</p>
+        </article>
+
+        <article class="mission-card">
+            <div class="mission-icon">🤝</div>
+            <h3>Compromisso</h3>
+            <p>Conectar animais que precisam de um lar com famílias responsáveis.</p>
+        </article>
+
+    </div>
+</section>
+
+<section class="animals" id="animais">
+
+    <div class="section-heading">
+        <span>ENCONTRE SEU COMPANHEIRO</span>
+        <h2>Conheça nossos animais</h2>
+        <p>Talvez seu melhor amigo esteja esperando por você.</p>
+    </div>
+
+    <div class="animals-grid" id="animalsGrid"></div>
+
+</section>
+
+<section class="contact" id="contato">
+    <h2>Um novo começo pode começar hoje.</h2>
+    <p>Adotar é oferecer amor e receber muito mais em troca.</p>
+    <a href="#animais" class="primary-button">Quero adotar →</a>
+</section>
+
+</main>
+
+<footer>
+    <a href="#" class="logo">Pet<span>Life</span>.</a>
+    <p>Adote. Cuide. Ame. 🐾</p>
+    <small>Projeto acadêmico desenvolvido para fins educacionais.</small>
+</footer>
+
+<!-- MODAL DE ADOÇÃO -->
+
+<div class="modal" id="adoptionModal">
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal">&times;</button>
+
+        <span class="tag">UM NOVO AMIGO</span>
+        <h2>Formulário de adoção</h2>
+
+        <p id="selectedAnimal">Preencha os dados para demonstrar seu interesse.</p>
+
+        <form id="adoptionForm">
+
+            <input type="text" id="nome" placeholder="Seu nome" required>
+
+            <input type="number" id="idade" placeholder="Sua idade" min="1" required>
+
+            <input type="text" id="cor" placeholder="Cor do animal" required>
+
+            <select id="porte" required>
+                <option value="">Porte do animal</option>
+                <option>Pequeno</option>
+                <option>Médio</option>
+                <option>Grande</option>
+            </select>
+
+            <textarea id="personalidade"
+                placeholder="Conte um pouco sobre o lar que você pode oferecer..."
+                required></textarea>
+
+            <button type="submit" class="primary-button">
+                Enviar interesse
+            </button>
+
+        </form>
+
+        <p class="form-message" id="formMessage"></p>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

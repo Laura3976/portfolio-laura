@@ -1,0 +1,403 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #050816;
+    color: #f8fafc;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(5, 8, 22, 0.85);
+    backdrop-filter: blur(15px);
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #22c55e;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.navbar nav a:hover {
+    color: #22c55e;
+}
+
+.nav-button,
+.primary-button {
+    display: inline-block;
+    padding: 12px 23px;
+    border-radius: 30px;
+    background: #22c55e;
+    color: #052e16;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: #4ade80;
+    transform: translateY(-3px);
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 150px 10% 90px;
+    background:
+        linear-gradient(90deg, #050816 15%, rgba(5,8,22,.8) 55%, rgba(5,8,22,.3)),
+        url("https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1600")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag,
+.section-heading span {
+    color: #22c55e;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #22c55e;
+}
+
+.hero p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.mission,
+.animals {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #94a3b8;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.mission-card {
+    padding: 30px 22px;
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 18px;
+    transition: .3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    border-color: #22c55e;
+}
+
+.mission-icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.mission-card h3 {
+    margin-bottom: 10px;
+}
+
+.mission-card p {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.animals {
+    background: #080d1d;
+}
+
+.animals-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.animal-card {
+    position: relative;
+    background: #111827;
+    border: 1px solid #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.animal-card:hover {
+    transform: translateY(-7px);
+    border-color: #22c55e;
+    box-shadow: 0 12px 35px rgba(34,197,94,.1);
+}
+
+.animal-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.animal-info {
+    padding: 22px;
+}
+
+.animal-info h3 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.animal-info p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.animal-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.adopt-button {
+    padding: 10px 20px;
+    background: #22c55e;
+    color: #052e16;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.adopt-button:hover {
+    background: #4ade80;
+}
+
+.favorite {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-size: 25px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.favorite.active {
+    color: #f87171;
+}
+
+.contact {
+    text-align: center;
+    padding: 90px 20px;
+    background: #0f172a;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #050816;
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+footer small {
+    color: #64748b;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.8);
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #111827;
+    border: 1px solid #22c55e;
+    border-radius: 20px;
+    padding: 35px;
+}
+
+.modal-content h2 {
+    margin: 12px 0;
+}
+
+.modal-content > p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+#adoptionForm {
+    display: grid;
+    gap: 13px;
+}
+
+#adoptionForm input,
+#adoptionForm select,
+#adoptionForm textarea {
+    width: 100%;
+    padding: 13px;
+    background: #050816;
+    color: white;
+    border: 1px solid #334155;
+    border-radius: 9px;
+    font-family: inherit;
+}
+
+#adoptionForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-message {
+    margin-top: 15px;
+    color: #4ade80;
+}
+
+@media (max-width: 850px) {
+    .mission-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar nav {
+        display: none;
+    }
+
+    .hero {
+        min-height: 580px;
+        padding: 130px 7% 70px;
+    }
+
+    .mission,
+    .animals {
+        padding: 70px 6%;
+    }
+
+    .animals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .modal-content {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,243 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  position: relative;
+  z-index: 0; /* cria contexto */
+
+  background-image: url("lightsON.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* overlay preto */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background: black;
+  opacity: 0;
+
+  transition: opacity 0.6s ease;
+  pointer-events: none;
+
+  z-index: -1; /* 👈 fica atrás do conteúdo */
+}
+
+/* quando o filme começa */
+body.filme-comecou::before {
+  opacity: 0.5; /* ajuste aqui */
+}
+
+
+
+/* Container */
+.container {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 25px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Avatar */
+.avatar {
+  width: 120px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #e50914;
+  box-shadow: 0 0 15px #e50914;
+}
+
+/* Título */
+.title {
+  color: #ff000d;
+  font-size: 30px;
+}
+
+/* Subtítulo */
+.subtitle {
+  color: #ffffff;
+}
+
+/* Links */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Botões */
+.btn {
+  padding: 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  display: block;
+}
+
+/* ===== BOTÕES ESTILO NETFLIX ===== */
+a {
+  display: block;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  text-decoration: none;
+
+  background-size: 200% 200%;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.acao {
+  background:#2B0000 ;
+}
+
+.comedia {
+  background: #5A0000;
+}
+
+.terror {
+  background: #8B0000;
+}
+
+.romance {
+  background: #B20710;
+}
+
+.ficcao {
+  background: #E50914;
+}
+
+.animacao {
+  background:#FF2A2A;
+}
+
+
+.btn {
+  background-color: transparent;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #B20710;
+  transform: scale(1.00);
+}
+
+
+/* HOVER (quando passa o mouse) */
+a:hover {
+  background-position: right center;
+  transform: scale(1.05) translateY(-3px);
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.7);
+  cursor: pointer;
+}
+
+/* BRILHO PASSANDO */
+a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.5), transparent);
+  transition: 0.5s;
+}
+
+a:hover::before {
+  left: 100%;
+}
+
+/* EFEITO AO CLICAR */
+a:active {
+  transform: scale(0.97);
+}
+
+body {
+  background-color: #141414;
+  position: relative;
+  overflow: hidden;
+}
+
+.netflix-logo {
+  animation: slideNetflix 2s ease forwards, fadeOut 1s ease 3s forwards;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: scale(1.2);
+  }
+}
+
+/* INTRO TELA PRETA */
+#intro {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* LOGO */
+.logo-intro {
+  width: 180px;
+  opacity: 0;
+  transform: scale(0.8);
+  animation: aparecerLogo 1.5s ease forwards;
+}
+
+/* ANIMAÇÃO DO LOGO */
+@keyframes aparecerLogo {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* SUMIR COM A INTRO */
+.sumir {
+  animation: sumirIntro 1s ease forwards;
+}
+
+@keyframes sumirIntro {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
